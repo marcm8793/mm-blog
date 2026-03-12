@@ -23,6 +23,12 @@
       "skills": [
         "typescript-magician"
       ]
+    },
+    {
+      "source": "vercel-labs/agent-skills",
+      "skills": [
+        "vercel-react-best-practices"
+      ]
     }
   ]
 }

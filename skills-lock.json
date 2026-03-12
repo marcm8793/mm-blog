@@ -25,6 +25,11 @@
       "source": "mcollina/skills",
       "sourceType": "github",
       "computedHash": "c2bdad6211d1b158617e2deef5616c98496a20a9f0da60a254215bf2cb3f0146"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "computedHash": "afeca00ac2f492d88fdd010e73d91719a5b57c564bb4a73325b0bd77e11323ab"
     }
   }
 }
