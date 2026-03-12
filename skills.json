@@ -1,0 +1,28 @@
+{
+  "$schema": "https://unpkg.com/skillman/skills_schema.json",
+  "skills": [
+    {
+      "source": "shadcn/ui",
+      "skills": []
+    },
+    {
+      "source": "anthropics/skills",
+      "skills": [
+        "frontend-design"
+      ]
+    },
+    {
+      "source": "vercel-labs/next-skills",
+      "skills": [
+        "next-best-practices",
+        "next-cache-components"
+      ]
+    },
+    {
+      "source": "mcollina/skills",
+      "skills": [
+        "typescript-magician"
+      ]
+    }
+  ]
+}
